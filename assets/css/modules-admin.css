@@ -1,0 +1,278 @@
+/* SmartForms Pro Modules Admin CSS */
+
+.wpsfp-dashboard {
+    max-width: 1200px;
+}
+
+.wpsfp-dashboard-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.wpsfp-welcome-panel {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 24px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.wpsfp-welcome-panel h2 {
+    margin: 0 0 16px;
+    color: #1d2327;
+    font-size: 21px;
+    font-weight: 400;
+}
+
+.wpsfp-welcome-panel-column-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.wpsfp-welcome-panel-column h3 {
+    margin: 0 0 12px;
+    color: #1d2327;
+    font-size: 16px;
+}
+
+.wpsfp-welcome-panel-column ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.wpsfp-welcome-panel-column li {
+    margin: 0 0 8px;
+}
+
+.wpsfp-module-link {
+    display: inline-flex;
+    align-items: center;
+    color: #0073aa;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.wpsfp-module-link:hover {
+    color: #005a87;
+}
+
+.wpsfp-module-link .dashicons {
+    margin-right: 8px;
+    width: 16px;
+    height: 16px;
+    font-size: 16px;
+}
+
+.wpsfp-stats-overview {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.wpsfp-stat-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.wpsfp-stat-card h3 {
+    margin: 0 0 10px;
+    color: #646970;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.wpsfp-stat-number {
+    display: block;
+    font-size: 32px;
+    font-weight: 600;
+    color: #0073aa;
+    line-height: 1;
+}
+
+.wpsfp-recent-activity {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.wpsfp-recent-activity h3 {
+    margin: 0 0 16px;
+    color: #1d2327;
+    font-size: 16px;
+}
+
+.wpsfp-activity-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.wpsfp-activity-item:last-child {
+    border-bottom: none;
+}
+
+.wpsfp-activity-meta {
+    color: #646970;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* Module-specific styles */
+.wpsfp-module-editor {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.wpsfp-field-builder {
+    margin-top: 20px;
+}
+
+.wpsfp-field-item {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.wpsfp-field-item.ui-sortable-helper {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    cursor: grabbing;
+}
+
+.wpsfp-field-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.wpsfp-field-title {
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.wpsfp-field-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.wpsfp-field-action {
+    background: none;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    color: #646970;
+    border-radius: 2px;
+}
+
+.wpsfp-field-action:hover {
+    color: #0073aa;
+    background: rgba(0,115,170,0.1);
+}
+
+.wpsfp-field-settings {
+    display: none;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.wpsfp-field-settings.active {
+    display: block;
+}
+
+.wpsfp-setting-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.wpsfp-setting-label {
+    min-width: 120px;
+    margin-right: 15px;
+    font-weight: 500;
+    color: #1d2327;
+}
+
+.wpsfp-setting-input {
+    flex: 1;
+}
+
+.wpsfp-setting-input input,
+.wpsfp-setting-input select,
+.wpsfp-setting-input textarea {
+    width: 100%;
+    max-width: 300px;
+}
+
+/* Form preview */
+.wpsfp-form-preview {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.wpsfp-preview-header {
+    display: flex;
+    align-items: center;
+    justify-content: between;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.wpsfp-preview-title {
+    margin: 0;
+    font-size: 16px;
+    color: #1d2327;
+}
+
+.wpsfp-preview-refresh {
+    margin-left: auto;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .wpsfp-welcome-panel-column-container {
+        grid-template-columns: 1fr;
+    }
+
+    .wpsfp-stats-overview {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+
+    .wpsfp-setting-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .wpsfp-setting-label {
+        margin-bottom: 8px;
+        min-width: auto;
+    }
+
+    .wpsfp-setting-input {
+        width: 100%;
+    }
+}
